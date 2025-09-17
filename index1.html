@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Preammamdiram Kalyani — Portfolio</title>
+  <meta name="description" content="Preammamdiram Kalyani | Student | Python, C | Aditya Degree College" />
+  <style>
+    :root{
+      --bg:#fff; --fg:#0f1724; --muted:#525864; --card:#f6f8fa; --accent:#6d28d9;
+      --accent-2:#06b6d4; --radius:14px;
+    }
+    :root[data-theme="dark"]{
+      --bg:#0b1220; --fg:#e6eef8; --muted:#9fb0c9; --card:#0f1724; --accent:#8b5cf6; --accent-2:#08a5b3;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter, Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+      background:var(--bg); color:var(--fg); -webkit-font-smoothing:antialiased; line-height:1.45;
+      padding:28px;
+    }
+
+    .container{max-width:1000px; margin:0 auto; display:grid; gap:24px}
+    header{
+      display:flex; gap:16px; align-items:center; justify-content:space-between;
+    }
+    .brand{display:flex; gap:14px; align-items:center}
+    .avatar{
+      width:64px; height:64px; border-radius:12px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-2)); color:white;
+      display:flex; align-items:center; justify-content:center; font-weight:700; font-size:20px;
+      box-shadow:0 10px 30px rgba(11,14,20,0.25);
+    }
+    h1{font-size:20px; margin:0}
+    .subtitle{font-size:13px; color:var(--muted); margin-top:2px}
+
+    nav{display:flex; gap:10px; align-items:center}
+    nav a{font-size:14px; color:var(--muted); text-decoration:none; padding:8px;border-radius:8px}
+    nav a:hover{background:rgba(0,0,0,0.05)}
+
+    .hero{
+      display:grid; grid-template-columns:1fr; gap:18px; background:var(--card); padding:18px; border-radius:var(--radius);
+      box-shadow: 0 8px 24px rgba(2,6,23,0.06);
+    }
+    @media(min-width:780px){ .hero{ grid-template-columns:220px 1fr } }
+
+    .left{
+      display:flex; flex-direction:column; gap:10px; align-items:center;
+    }
+    .left .info{font-size:14px; color:var(--muted); text-align:center}
+    .btn{display:inline-block; padding:10px 14px; background:linear-gradient(90deg,var(--accent),var(--accent-2)); color:white; border-radius:10px; text-decoration:none; font-weight:600}
+    .muted{color:var(--muted)}
+
+    section{background:var(--card); padding:18px; border-radius:12px; box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+    .grid-2{display:grid; grid-template-columns:1fr; gap:16px}
+    @media(min-width:900px){ .grid-2{ grid-template-columns:1fr 1fr } }
+
+    .chips{display:flex; flex-wrap:wrap; gap:8px}
+    .chip{background:rgba(0,0,0,0.04); padding:8px 10px; border-radius:999px; font-size:13px; color:var(--muted)}
+
+    table{width:100%; border-collapse:collapse; font-size:14px}
+    th,td{padding:8px 10px; text-align:left; border-bottom:1px solid rgba(0,0,0,0.06)}
+    th{font-weight:700; color:var(--muted); font-size:13px}
+
+    footer{font-size:13px; color:var(--muted); text-align:center; padding:8px 0}
+
+    /* small utilities */
+    .small{font-size:13px; color:var(--muted)}
+    .strong{font-weight:700}
+    .row{display:flex; gap:12px; align-items:center; flex-wrap:wrap}
+    .toggle{background:transparent; border:1px solid rgba(0,0,0,0.08); padding:8px; border-radius:9px; cursor:pointer}
+    .download{display:inline-flex; gap:8px; align-items:center}
+
+  </style>
+</head>
+<body>
+  <div class="container" id="site">
+    <header>
+      <div class="brand">
+        <div class="avatar">PK</div>
+        <div>
+          <h1>Preammamdiram Kalyani</h1>
+          <div class="subtitle">Aspiring Professional • Python &amp; C • Aditya Degree College</div>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="toggle" title="Toggle dark / light">Toggle Theme</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="about" aria-labelledby="about-heading">
+        <div class="left" role="region" aria-label="Personal card">
+          <div class="avatar" style="width:140px;height:140px;border-radius:16px;font-size:36px">P.K</div>
+          <div class="info">
+            <div class="small"><strong>Address:</strong> 3-3-63, Krishna Rao Street, K. Agraharam, Amalapuram</div>
+            <div class="small"><strong>Phone:</strong> 7672032120</div>
+            <div style="height:8px"></div>
+            <!-- Replace the href with your actual file name if different -->
+            <a class="btn download" href="kalyani_resume.docx" download>Download Resume</a>
+          </div>
+        </div>
+
+        <div>
+          <h2 id="about-heading" style="margin-top:0">Career Objective</h2>
+          <p>To work and succeed in a stimulating and challenging environment, contributing to the success of the company while gaining opportunities for professional growth.</p>
+
+          <div style="margin-top:14px">
+            <div class="row" style="justify-content:flex-start">
+              <div><strong>DOB:</strong> 02 Aug 2005</div>
+              <div><strong>Gender:</strong> Female</div>
+              <div><strong>Languages:</strong> Telugu, English</div>
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <h3 style="margin:6px 0">Summary</h3>
+            <p class="small">Passionate student currently pursuing a degree at Aditya Degree College with experience in Python and C programming and multiple online certifications. Strong communication skills and a keen interest in learning languages and personal development.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <div class="chips" style="margin-top:10px">
+          <div class="chip">Python</div>
+          <div class="chip">C</div>
+          <div class="chip">Typing &amp; Computer Skills</div>
+          <div class="chip">Communication</div>
+        </div>
+      </section>
+
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div style="overflow-x:auto">
+          <table>
+            <thead>
+              <tr>
+                <th>Degree / Course</th>
+                <th>Institute / College</th>
+                <th>University / Board</th>
+                <th>Percentage / CGPA</th>
+                <th>Year of Passing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>SSC</td>
+                <td>S.P.R.M Blue Convent (E.M) High School</td>
+                <td>SSC Board, AP</td>
+                <td>96%</td>
+                <td>2020</td>
+              </tr>
+              <tr>
+                <td>Intermediate (Bi.P.C)</td>
+                <td>Sri Chaitanya Junior College</td>
+                <td>Intermediate Board, AP</td>
+                <td>51.4%</td>
+                <td>2022</td>
+              </tr>
+              <tr>
+                <td>B.Sc. (Degree)</td>
+                <td>Aditya Degree College</td>
+                <td>Adikavi Nannaya University</td>
+                <td>70% (Pursuing)</td>
+                <td>Pursuing</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="achievements" aria-labelledby="achieve-heading" class="grid-2">
+        <div>
+          <h2 id="achieve-heading">Achievements</h2>
+          <ul>
+            <li>Pearson Meapro Certificate</li>
+            <li>EdX Certificate</li>
+            <li>TCS Certificate</li>
+            <li>Alison Certificate</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Strengths</h3>
+          <p class="small">Good communication skills, self-motivated and quick learner.</p>
+
+          <h3 style="margin-top:12px">Areas of Interest</h3>
+          <p class="small">Learning new languages, self-analysis, personal development.</p>
+
+          <h3 style="margin-top:12px">Hobbies</h3>
+          <p class="small">Reading books</p>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <div class="grid-2" style="gap:12px">
+          <div>
+            <p><strong>Phone:</strong> 7672032120</p>
+            <p class="small"><strong>Address:</strong> 3-3-63, Krishna Rao Street, K. Agraharam, Amalapuram</p>
+          </div>
+          <div>
+            <p class="small"><strong>Declaration</strong></p>
+            <p class="small">I hereby declare that the details furnished above are true to the best of my knowledge and belief.</p>
+            <p style="margin-top:10px"><strong>— P. Kalyani</strong></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="small">Built with HTML &amp; CSS • Dark / Light theme • Replace the resume filename if needed</div>
+    </footer>
+  </div>
+
+  <script>
+    // Theme toggle: saves preference to localStorage
+    (function(){
+      const root = document.documentElement;
+      const saved = localStorage.getItem('theme-mode');
+      if(saved === 'dark') root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+
+      const btn = document.getElementById('themeToggle');
+      btn.addEventListener('click', ()=>{
+        if(document.documentElement.getAttribute('data-theme') === 'dark'){
+          document.documentElement.removeAttribute('data-theme');
+          localStorage.setItem('theme-mode','light');
+        } else {
+          document.documentElement.setAttribute('data-theme','dark');
+          localStorage.setItem('theme-mode','dark');
+        }
+      });
+
+      // Smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(a=>{
+        a.addEventListener('click', (e)=>{
+          const target = document.querySelector(a.getAttribute('href'));
+          if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
